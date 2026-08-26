@@ -17,7 +17,7 @@ namespace HomeWorckCombinationAbstractClassAndInterface
 
         public override string GetInfo()
         {
-            return $"Автомобиль: {GetMake()} {GetModel}, {_year} года";
+            return $"Автомобиль: {GetMake()} {GetModel()}, {_year} года";
         }
 
         public double CalculateRentalCost(int days)
