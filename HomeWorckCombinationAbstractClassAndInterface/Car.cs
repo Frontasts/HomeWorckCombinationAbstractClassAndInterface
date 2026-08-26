@@ -14,5 +14,17 @@ namespace HomeWorckCombinationAbstractClassAndInterface
         {
             _year = year;
         }
+
+        public override string GetInfo()
+        {
+            return $"Автомобиль: {GetMake()} {GetModel}, {_year} года";
+        }
+
+        public double CalculateRentalCost(int days)
+        {
+            double baseRate = 1500.0;
+            double ageSurcharge = (DateTime.Now.Year - _year) > 5 ? 200.0 : 0.0;
+            return days * (baseRate + ageSurcharge);
+        }
     }
 }
