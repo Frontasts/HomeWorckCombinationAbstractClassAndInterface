@@ -16,5 +16,7 @@ namespace HomeWorckCombinationAbstractClassAndInterface
             _make = make;
             _model = model;
         }
+
+        public abstract string GetInfo();
     }
 }
