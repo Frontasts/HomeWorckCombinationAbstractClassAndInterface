@@ -8,13 +8,13 @@ namespace HomeWorckCombinationAbstractClassAndInterface
 {
     public abstract class Vehicle
     {
-        private string Make;
-        private string Model;
+        private string _make;
+        private string _model;
 
         protected Vehicle(string make, string model)
         {
-            Make = make;
-            Model = model;
+            _make = make;
+            _model = model;
         }
     }
 }
