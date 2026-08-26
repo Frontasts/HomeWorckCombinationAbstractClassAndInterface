@@ -18,5 +18,15 @@ namespace HomeWorckCombinationAbstractClassAndInterface
         }
 
         public abstract string GetInfo();
+
+        public string GetMake()
+        {
+            return _make;
+        }
+
+        public string GetModel()
+        {
+            return _model;
+        }
     }
 }
